@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma To-Do List – TP3</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <h1>Ma To-Do List</h1>
+    <div class="utilisateur">
+      <span id="nom-utilisateur"></span>
+      <button id="btn-deconnexion" class="btn btn-secondaire">Déconnexion</button>
+    </div>
+  </header>
+
+  <main class="carte carte-large">
+    <form id="form-tache" class="ajout">
+      <input type="text" id="texte-tache" placeholder="Nouvelle tâche…" maxlength="100" required>
+      <button type="submit" class="btn">Ajouter</button>
+    </form>
+
+    <div class="filtres">
+      <button class="filtre actif" data-filtre="toutes">Toutes</button>
+      <button class="filtre" data-filtre="a-faire">À faire</button>
+      <button class="filtre" data-filtre="terminees">Terminées</button>
+    </div>
+
+    <ul id="liste-taches" class="liste"></ul>
+
+    <footer class="bas-liste">
+      <span id="compteur">0 tâche restante</span>
+      <button id="btn-vider" class="lien">Supprimer les tâches terminées</button>
+    </footer>
+  </main>
+
+  <script src="js/todo.js"></script>
+</body>
+</html>

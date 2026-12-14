@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion – TP3 To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-login">
+  <main class="carte">
+    <h1>Connexion</h1>
+    <p class="sous-titre">Connectez-vous pour accéder à votre liste de tâches.</p>
+
+    <form id="form-login" novalidate>
+      <label for="email">Adresse e-mail</label>
+      <input type="email" id="email" placeholder="exemple@mail.com" autocomplete="username" required>
+
+      <label for="mdp">Mot de passe</label>
+      <input type="password" id="mdp" placeholder="6 caractères minimum" autocomplete="current-password" required>
+
+      <p id="message-erreur" class="erreur" role="alert"></p>
+
+      <button type="submit" class="btn">Se connecter</button>
+    </form>
+
+    <p class="aide">Compte de démonstration : <code>demo@tp3.ma</code> / <code>123456</code></p>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
