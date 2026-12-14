@@ -7,5 +7,3 @@ Petite application web en HTML, CSS et JavaScript :
 - Les tâches sont enregistrées dans le navigateur (`localStorage`)
 
 Compte de démonstration : `demo@tp3.ma` / `123456`
-
-Site en ligne : `https://VOTRE-NOM.github.io/tp3-todo-list/login.html`
